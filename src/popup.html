@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=400">
+  <title>tabctl</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>tabctl</h1>
+    <span class="tab-count" id="tabCount">0 tabs</span>
+  </header>
+
+  <div class="actions">
+    <button id="saveSession" title="Save current session">
+      Save Session
+    </button>
+    <button id="restoreSession" title="Restore last session">
+      Restore Session
+    </button>
+    <button id="closeDuplicates" title="Close duplicate tabs">
+      Close Duplicates
+    </button>
+  </div>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Filter tabs...">
+  </div>
+
+  <div id="groupList" class="group-list">
+    <!-- Tab groups rendered here -->
+  </div>
+
+  <div class="saved-sessions" id="savedSessions">
+    <h2>Saved Sessions</h2>
+    <ul id="sessionList"></ul>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

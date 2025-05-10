@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "tabctl",
+  "version": "1.2.0",
+  "description": "Lightweight Chrome extension for managing developer tabs. Group by project, save sessions, quick-switch.",
+  "permissions": ["tabs", "storage", "tabGroups"],
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "icons/icon.svg",
+      "48": "icons/icon.svg",
+      "128": "icons/icon.svg"
+    }
+  },
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "icons": {
+    "16": "icons/icon.svg",
+    "48": "icons/icon.svg",
+    "128": "icons/icon.svg"
+  }
+}
